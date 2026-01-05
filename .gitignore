@@ -1,0 +1,6 @@
+venv/
+tracks/
+*.json
+.cache/*
+build/
+.cache/
